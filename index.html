@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuenta Corriente On Fit</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    background: #F5F4EE;
+    color: #1a1a1a;
+    padding: 16px;
+    max-width: 480px;
+    margin: 0 auto;
+    min-height: 100vh;
+    line-height: 1.4;
+  }
+  h1 {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-align: center;
+    color: #5F5E5A;
+    letter-spacing: 1.2px;
+  }
+  .card {
+    border-radius: 14px;
+    padding: 18px 16px;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .lbl {
+    font-size: 10px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    opacity: 0.85;
+  }
+  .amt {
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+  .sub {
+    font-size: 11px;
+    margin-top: 4px;
+    opacity: 0.7;
+  }
+  .green-card { background: #E1F5EE; color: #0F6E56; }
+  .gray-card { background: #ECEAE0; color: #5F5E5A; }
+  .yellow-card { background: #FAEEDA; color: #854F0B; }
+  .updated {
+    text-align: center;
+    font-size: 11px;
+    color: #888780;
+    margin: 14px 0 18px;
+  }
+  .section-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 16px 4px 10px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .section-title span {
+    color: #888780;
+    font-weight: 400;
+    font-size: 12px;
+  }
+  .row {
+    background: #FFFFFF;
+    border: 0.5px solid #D3D1C7;
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-bottom: 6px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .row-pending {
+    border-left: 3px solid #BA7517;
+  }
+  .left { flex: 1; min-width: 0; }
+  .desc {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 3px;
+    word-break: break-word;
+  }
+  .badge {
+    display: inline-block;
+    background: #FAEEDA;
+    color: #854F0B;
+    font-size: 9px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-left: 6px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    vertical-align: middle;
+  }
+  .dt { font-size: 11px; color: #888780; }
+  .right {
+    text-align: right;
+    white-space: nowrap;
+  }
+  .red { color: #A32D2D; font-weight: 600; font-size: 13px; }
+  .green { color: #0F6E56; font-weight: 600; font-size: 13px; }
+  .usd-amt { font-size: 11px; font-weight: 500; margin-top: 2px; }
+  .legend {
+    margin-top: 16px;
+    padding: 10px 12px;
+    background: #ECEAE0;
+    border-radius: 10px;
+    font-size: 11px;
+    color: #5F5E5A;
+    line-height: 1.6;
+    text-align: center;
+  }
+  .print-btn {
+    display: block;
+    width: 100%;
+    background: #0F6E56;
+    color: #fff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+  @media print {
+    body { background: #fff; padding: 20px; max-width: 100%; }
+    .print-btn { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<button class="print-btn" onclick="window.print()">🖨️ Imprimir / Guardar como PDF</button>
+
+<h1>CUENTA CORRIENTE · ON FIT</h1>
+
+<div class="card green-card">
+  <div class="lbl">La empresa te debe</div>
+  <div class="amt">$27.392.357</div>
+  <div class="sub">Pesos argentinos</div>
+</div>
+
+<div class="card gray-card">
+  <div class="lbl">Saldo USD</div>
+  <div class="amt">US$ 0</div>
+  <div class="sub">Cancelado</div>
+</div>
+
+<div class="card yellow-card">
+  <div class="lbl">Efectivo en poder de Mariana</div>
+  <div class="amt">$2.000.000</div>
+  <div class="sub">Pendiente de entrega</div>
+</div>
+
+<div class="updated">Actualizado al 29/04/2026</div>
+
+<div class="section-title">Movimientos <span>14 registros</span></div>
+
+<div class="row"><div class="left"><div class="desc">Cobro venta TV a empleado</div><div class="dt">29/04/2026</div></div><div class="right"><div class="red">+$70.000</div></div></div>
+<div class="row"><div class="left"><div class="desc">Pago acciones Jacinta abril</div><div class="dt">28/04/2026</div></div><div class="right"><div class="green">−$283.460</div></div></div>
+<div class="row"><div class="left"><div class="desc">Pago acciones Morito abril</div><div class="dt">28/04/2026</div></div><div class="right"><div class="green">−$1.623.217</div></div></div>
+<div class="row"><div class="left"><div class="desc">Pago acciones Miyasato abril</div><div class="dt">28/04/2026</div></div><div class="right"><div class="green">−$8.651.671</div></div></div>
+<div class="row"><div class="left"><div class="desc">Entrega a Daniel Cirio</div><div class="dt">28/04/2026</div></div><div class="right"><div class="green">−$1.192.872</div></div></div>
+<div class="row"><div class="left"><div class="desc">Rendición acciones abril</div><div class="dt">28/04/2026</div></div><div class="right"><div class="green">−$25.578.589</div></div></div>
+<div class="row"><div class="left"><div class="desc">Entrega a Juan Pablo</div><div class="dt">28/04/2026</div></div><div class="right"><div class="green usd-amt">−US$ 390</div></div></div>
+<div class="row"><div class="left"><div class="desc">Retiro Lavalle</div><div class="dt">24/04/2026</div></div><div class="right"><div class="red">+$2.000.000</div><div class="red usd-amt">+US$ 300</div></div></div>
+<div class="row"><div class="left"><div class="desc">Retiro Olivos</div><div class="dt">23/04/2026</div></div><div class="right"><div class="red">+$1.600.000</div></div></div>
+<div class="row"><div class="left"><div class="desc">Retiro Malvinas</div><div class="dt">22/04/2026</div></div><div class="right"><div class="red">+$2.000.000</div></div></div>
+<div class="row"><div class="left"><div class="desc">Retiro Recoleta</div><div class="dt">22/04/2026</div></div><div class="right"><div class="red usd-amt">+US$ 90</div></div></div>
+<div class="row row-pending"><div class="left"><div class="desc">Retiro Pilar (Mariana)<span class="badge">PENDIENTE</span></div><div class="dt">21/04/2026 · plata aún no recibida</div></div><div class="right"><div class="red">+$2.000.000</div></div></div>
+<div class="row"><div class="left"><div class="desc">Retiro Pilar</div><div class="dt">21/04/2026</div></div><div class="right"><div class="red">+$1.192.872</div></div></div>
+<div class="row"><div class="left"><div class="desc">Saldo inicial</div><div class="dt">21/04/2026 · punto de partida</div></div><div class="right"><div class="red">$1.074.580</div></div></div>
+
+<div class="legend">
+  <span style="color: #A32D2D; font-weight: 600;">+</span> suma deuda con la empresa &nbsp;·&nbsp;
+  <span style="color: #0F6E56; font-weight: 600;">−</span> baja deuda &nbsp;·&nbsp;
+  <span style="color: #854F0B; font-weight: 600;">●</span> pendiente
+</div>
+
+</body>
+</html>
